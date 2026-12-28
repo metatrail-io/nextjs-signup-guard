@@ -1,5 +1,17 @@
 # Next.js signup guard
 
+<p>
+  <a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15"></a>
+  <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></a>
+  <a href="lib/metatrail.ts"><img src="https://img.shields.io/badge/check-no_dependencies-1DD19B?style=flat-square" alt="No dependencies for the check"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-3fb950?style=flat-square" alt="License: MIT"></a>
+  <a href="https://metatrail.io"><img src="https://img.shields.io/badge/Site-metatrail.io-8B69FD?style=flat-square" alt="Site"></a>
+  <a href="https://metatrail.io/docs/trust"><img src="https://img.shields.io/badge/Docs-trust_API-0969da?style=flat-square" alt="Docs"></a>
+  <a href="https://app.metatrail.io/signup"><img src="https://img.shields.io/badge/API_key-free-1DD19B?style=flat-square" alt="Free API key"></a>
+</p>
+
+![How the signup check works: form, server action, trust API, three verdicts](docs/flow.png)
+
 Stop disposable-email signups in a Next.js app with one API call. No list of domains to keep
 up to date.
 
